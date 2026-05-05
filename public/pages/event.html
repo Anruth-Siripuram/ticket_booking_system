@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event - TicketBook</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <div class="topbar">
+        <h1>🎟️ Event Details</h1>
+        <button class="secondary" onclick="goHome()">← Back</button>
+    </div>
+
+    <div class="card">
+        <h2 id="title">Loading...</h2>
+        <p id="desc"></p>
+        <p id="venue"></p>
+        <p id="date"></p>
+
+        <div class="ticket-info">
+            <span>💰 Price: ₹<strong id="price">-</strong></span>
+            <span>🎫 Total: <strong id="total">-</strong></span>
+            <span>✅ Available: <strong id="available">-</strong></span>
+        </div>
+
+        <hr>
+
+        <label>Number of Tickets</label>
+        <input id="tickets" type="number" min="1" placeholder="Enter quantity">
+        <h3>Total Amount: ₹<span id="totalAmount">0</span></h3>
+
+        <button onclick="book()">Book Tickets</button>
+    </div>
+</div>
+<script src="../js/auth.js"></script>
+<script src="../js/booking.js"></script>
+</body>
+</html>

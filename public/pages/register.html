@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register - TicketBook</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container center-flex">
+    <div class="card login-card">
+        <h1>🎟️ TicketBook</h1>
+        <p class="subtitle">Create your account</p>
+
+        <input id="name" placeholder="Full Name">
+        <input id="email" type="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password">
+        <input id="dept" placeholder="Department">
+
+        <button onclick="register()">Register</button>
+        <button class="secondary" onclick="goLogin()">Back to Login</button>
+    </div>
+</div>
+<script src="../js/auth.js"></script>
+</body>
+</html>

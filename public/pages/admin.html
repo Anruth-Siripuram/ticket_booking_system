@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - TicketBook</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <div class="topbar">
+        <h1>⚙️ Admin Dashboard</h1>
+        <button class="danger" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="card">
+        <h2>Add New Event</h2>
+        <input id="name" placeholder="Event Name">
+        <input id="desc" placeholder="Description">
+        <input id="date" type="datetime-local">
+        <input id="venue" placeholder="Venue">
+        <input id="price" type="number" placeholder="Ticket Price (₹)">
+        <input id="tickets" type="number" placeholder="Total Tickets">
+        <button onclick="addEvent()">➕ Add Event</button>
+    </div>
+
+    <h2>All Events</h2>
+    <div id="events" class="grid"></div>
+
+    <h2>Cancellation Requests</h2>
+    <div id="cancellations"></div>
+    <h2>📋 Bookings</h2>
+    <div id="bookings"></div>
+
+        <h2>💰 Total Revenue: ₹<span id="totalRevenue">0</span></h2>
+
+        <h3>📊 Revenue Per Event</h3>
+    <div id="eventRevenue"></div>
+</div>
+
+<script src="../js/auth.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>
